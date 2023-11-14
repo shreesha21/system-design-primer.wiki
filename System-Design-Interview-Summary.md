@@ -1,17 +1,17 @@
-System Design Framework
-Rate Limiter
-Consistent Hashing
-Key Value Store
-UID Generator
-URL Shortener
-Web Crawler
-Notification System
-News Feed System
-Chat System
-Search Autocomplete system
-Youtube
-Google Drive
-Object Stores
+* System Design Framework
+* Rate Limiter
+* Consistent Hashing
+* Key Value Store
+* UID Generator
+* URL Shortener
+* Web Crawler
+* Notification System
+* News Feed System
+* Chat System
+* Search Autocomplete system
+* Youtube
+* Google Drive
+* Object Stores
 
 # System Design Framework
 ***
